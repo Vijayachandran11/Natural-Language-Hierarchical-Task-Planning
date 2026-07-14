@@ -1,0 +1,17 @@
+
+TEMPORAL_RELATION_PROMPT = """[INST]
+Determine temporal ordering of sibling robot tasks.
+Parent task: {parent_id}
+Child tasks:
+{tasks}
+Instruction: "{instruction}"
+Rules:
+- Tasks can be done in any sequence -> "any order"
+- One must finish before another -> "X.X must be done before Y.Y"
+- Strict sequence -> "first X.X, then Y.Y, then Z.Z"
+Return ONLY valid flat JSON:
+{{
+  "parent_task_id": "{parent_id}",
+  "child_task_condition": "condition using IDs {child_ids}"
+}}
+[/INST]"""

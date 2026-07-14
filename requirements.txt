@@ -1,0 +1,7 @@
+ollama
+networkx
+matplotlib
+graphviz
+pydot
+numpy
+pandas
